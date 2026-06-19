@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherSphere</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🌤 WeatherSphere</h1>
+        <p id="date"></p>
+    </div>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="cityInput"
+            placeholder="Search any city..."
+        >
+        <button id="searchBtn">
+            🔍
+        </button>
+    </div>
+
+    <div id="weatherCard" class="weather-card">
+        <p class="placeholder">
+            Search for a city to view weather
+        </p>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
